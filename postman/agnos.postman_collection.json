@@ -1,0 +1,160 @@
+{
+	"info": {
+		"_postman_id": "c093b0f9-4852-4bf1-8a79-842140fd3fe8",
+		"name": "agnos",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "37142559",
+		"_collection_link": "https://interstellar-equinox-176218.postman.co/workspace/Team-Workspace~f8b8d8a3-4e86-4dd3-85ef-d1e164b85726/collection/37142559-c093b0f9-4852-4bf1-8a79-842140fd3fe8?action=share&source=collection_link&creator=37142559"
+	},
+	"item": [
+		{
+			"name": "create staff",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"username\": \"admin\",\n  \"password\": \"1234\",\n  \"hospitalID\": \"11111111-1111-1111-1111-111111111111\"\n}\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/api/staff/create",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"staff",
+						"create"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "login",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"username\": \"admin\",\n  \"password\": \"1234\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/api/staff/login",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"staff",
+						"login"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "patient",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3NjY2NTk3NTgsInN0YWZmX2lkIjoiYTE4NWRkNjUtNjY2MC00NGRlLWI3Y2ItNTIwZGE5OGY1ZmU0In0.q_3uz0DYXbDAwZCwavaM_8zVzr05X6Ky5I9qyD5_lXI",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/api/patient/search",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"patient",
+						"search"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "hospitals",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/api/hospitals?limit=10&page=1",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"hospitals"
+					],
+					"query": [
+						{
+							"key": "limit",
+							"value": "10"
+						},
+						{
+							"key": "page",
+							"value": "1"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "hospitals Copy",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/hospital-a/patient/search/AA1234567",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"hospital-a",
+						"patient",
+						"search",
+						"AA1234567"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
