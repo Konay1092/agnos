@@ -1,5 +1,5 @@
 
-# Agnos Candidate Assignment – Interview Ready
+# Agnos 
 Run:
 docker compose up --build
 Test:
